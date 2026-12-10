@@ -1,466 +1,7 @@
 {
-  "lastUpdated": "2026-12-09T19:50:27.667Z",
-  "totalDeals": 121,
+  "lastUpdated": "2026-12-10T07:49:07.148Z",
+  "totalDeals": 94,
   "deals": [
-    {
-      "id": "fc-SPAR-1796845742200-jjzvv",
-      "brand": "SPAR",
-      "logo": "🛒",
-      "title": "- Aktionen & Flugblätter",
-      "description": "SPAR Angebote: - Aktionen & Flugblätter",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "supermarkt",
-      "source": "Firecrawl: SPAR Angebote",
-      "url": "https://www.spar.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:02.200Z"
-    },
-    {
-      "id": "fc-SPAR-1796845742201-dmwqj",
-      "brand": "SPAR",
-      "logo": "🛒",
-      "title": "[Aktionen & Flugblätter\\",
-      "description": "SPAR Angebote: [Aktionen & Flugblätter\\",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "supermarkt",
-      "source": "Firecrawl: SPAR Angebote",
-      "url": "https://www.spar.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:02.201Z"
-    },
-    {
-      "id": "fc-SPAR-1796845742201-cx1pb",
-      "brand": "SPAR",
-      "logo": "🛒",
-      "title": "!SPAR-Flugblatt-Icon](https://www.spar.at/aktionen \"Zu den SPAR Aktion",
-      "description": "SPAR Angebote: !SPAR-Flugblatt-Icon](https://www.spar.at/aktionen \"Zu den SPAR Aktion",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "supermarkt",
-      "source": "Firecrawl: SPAR Angebote",
-      "url": "https://www.spar.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:02.201Z"
-    },
-    {
-      "id": "fc-SPAR-1796845742201-20kdp",
-      "brand": "SPAR",
-      "logo": "🛒",
-      "title": "Zum Seitenanfang",
-      "description": "SPAR Angebote: Zum Seitenanfang",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "supermarkt",
-      "source": "Firecrawl: SPAR Angebote",
-      "url": "https://www.spar.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:02.201Z"
-    },
-    {
-      "id": "fc-INTERSPAR-1796845747806-dbg1t",
-      "brand": "INTERSPAR",
-      "logo": "🛒",
-      "title": "Zum Hauptinhalt springen",
-      "description": "INTERSPAR: Zum Hauptinhalt springen",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "supermarkt",
-      "source": "Firecrawl: INTERSPAR",
-      "url": "https://www.interspar.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:07.806Z"
-    },
-    {
-      "id": "fc-INTERSPAR-1796845747806-h42ar",
-      "brand": "INTERSPAR",
-      "logo": "🛒",
-      "title": "📦 GRATIS Lieferung ab 50 € Bestellwert bis 16.12. (ausgenommen Spedit",
-      "description": "INTERSPAR: 📦 GRATIS Lieferung ab 50 € Bestellwert bis 16.12. (ausgenommen Spedit",
-      "type": "gratis",
-      "badge": "gratis",
-      "category": "supermarkt",
-      "source": "Firecrawl: INTERSPAR",
-      "url": "https://www.interspar.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": true,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:07.806Z"
-    },
-    {
-      "id": "fc-INTERSPAR-1796845747807-thdxb",
-      "brand": "INTERSPAR",
-      "logo": "🛒",
-      "title": "Angebote & Sale",
-      "description": "INTERSPAR: Angebote & Sale",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "supermarkt",
-      "source": "Firecrawl: INTERSPAR",
-      "url": "https://www.interspar.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:07.807Z"
-    },
-    {
-      "id": "fc-INTERSPAR-1796845747807-g3qeg",
-      "brand": "INTERSPAR",
-      "logo": "🛒",
-      "title": "Flugblätter](https://www.interspar.at/aktionen/)",
-      "description": "INTERSPAR: Flugblätter](https://www.interspar.at/aktionen/)",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "supermarkt",
-      "source": "Firecrawl: INTERSPAR",
-      "url": "https://www.interspar.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:07.807Z"
-    },
-    {
-      "id": "fc-MediaMarkt-1796845755697-xiqxt",
-      "brand": "MediaMarkt",
-      "logo": "📺",
-      "title": "Zum Hauptinhalt wechseln",
-      "description": "MediaMarkt: Zum Hauptinhalt wechseln",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "technik",
-      "source": "Firecrawl: MediaMarkt",
-      "url": "https://www.mediamarkt.at/de/campaign/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:15.697Z"
-    },
-    {
-      "id": "fc-MediaMarkt-1796845755697-48txu",
-      "brand": "MediaMarkt",
-      "logo": "📺",
-      "title": "- Gratis Paketversand für myMediaMarkt ab 49,-³",
-      "description": "MediaMarkt: - Gratis Paketversand für myMediaMarkt ab 49,-³",
-      "type": "gratis",
-      "badge": "gratis",
-      "category": "technik",
-      "source": "Firecrawl: MediaMarkt",
-      "url": "https://www.mediamarkt.at/de/campaign/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": true,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:15.697Z"
-    },
-    {
-      "id": "fc-Saturn-1796845764817-ulnu4",
-      "brand": "Saturn",
-      "logo": "📺",
-      "title": "Zu den Angeboten",
-      "description": "Saturn: Zu den Angeboten",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "technik",
-      "source": "Firecrawl: Saturn",
-      "url": "https://www.saturn.at/de/campaign/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:24.817Z"
-    },
-    {
-      "id": "fc-Saturn-1796845764817-kytzn",
-      "brand": "Saturn",
-      "logo": "📺",
-      "title": "Technik, die Freunde macht: Jetzt Dyson Angebote für dich und deine Li",
-      "description": "Saturn: Technik, die Freunde macht: Jetzt Dyson Angebote für dich und deine Li",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "technik",
-      "source": "Firecrawl: Saturn",
-      "url": "https://www.saturn.at/de/campaign/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:24.817Z"
-    },
-    {
-      "id": "fc-Saturn-1796845764817-dsnl0",
-      "brand": "Saturn",
-      "logo": "📺",
-      "title": "Angebote entdecken",
-      "description": "Saturn: Angebote entdecken",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "technik",
-      "source": "Firecrawl: Saturn",
-      "url": "https://www.saturn.at/de/campaign/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:24.817Z"
-    },
-    {
-      "id": "fc-Douglas-1796845772178-cq3ep",
-      "brand": "Douglas",
-      "logo": "💄",
-      "title": "2 Gratis-Proben nach Wahl ab 10 € ¹ Versandkostenfrei ab 39,95 € 2–4 W",
-      "description": "Douglas: 2 Gratis-Proben nach Wahl ab 10 € ¹ Versandkostenfrei ab 39,95 € 2–4 W",
-      "type": "gratis",
-      "badge": "gratis",
-      "category": "beauty",
-      "source": "Firecrawl: Douglas",
-      "url": "https://www.douglas.at/de/c/sale/01",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": true,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:32.178Z"
-    },
-    {
-      "id": "fc-Douglas-1796845772178-1acow",
-      "brand": "Douglas",
-      "logo": "💄",
-      "title": "20% –20% ohne Code + 5 % in der App (Code: APP5). On top: Weihnachtskugel ",
-      "description": "Douglas: –20% ohne Code + 5 % in der App (Code: APP5). On top: Weihnachtskugel ",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "beauty",
-      "source": "Firecrawl: Douglas",
-      "url": "https://www.douglas.at/de/c/sale/01",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": false,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:32.178Z"
-    },
-    {
-      "id": "fc-Douglas-1796845772178-dpmi6",
-      "brand": "Douglas",
-      "logo": "💄",
-      "title": "Angebote Angebote Menü öffnen",
-      "description": "Douglas: Angebote Angebote Menü öffnen",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "beauty",
-      "source": "Firecrawl: Douglas",
-      "url": "https://www.douglas.at/de/c/sale/01",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:32.178Z"
-    },
-    {
-      "id": "fc-Douglas-1796845772178-hcawz",
-      "brand": "Douglas",
-      "logo": "💄",
-      "title": "Sale Sale Menü öffnen",
-      "description": "Douglas: Sale Sale Menü öffnen",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "beauty",
-      "source": "Firecrawl: Douglas",
-      "url": "https://www.douglas.at/de/c/sale/01",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:32.178Z"
-    },
-    {
-      "id": "fc-Douglas-1796845772179-71goq",
-      "brand": "Douglas",
-      "logo": "💄",
-      "title": "40% - Extrait de Parfum: 15-40 %",
-      "description": "Douglas: - Extrait de Parfum: 15-40 %",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "beauty",
-      "source": "Firecrawl: Douglas",
-      "url": "https://www.douglas.at/de/c/sale/01",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": true,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:32.179Z"
-    },
-    {
-      "id": "fc-BIPA-1796845776554-jxju8",
-      "brand": "BIPA",
-      "logo": "💇",
-      "title": "10% 26DE1616-57D6-408A-8F66-14D3D4E6F40864B08BCF-4E29-4D11-B9A7-E8B92F8A1B",
-      "description": "BIPA: 26DE1616-57D6-408A-8F66-14D3D4E6F40864B08BCF-4E29-4D11-B9A7-E8B92F8A1B",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "beauty",
-      "source": "Firecrawl: BIPA",
-      "url": "https://www.bipa.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": false,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:36.554Z"
-    },
-    {
-      "id": "fc-BIPA-1796845776554-n8w50",
-      "brand": "BIPA",
-      "logo": "💇",
-      "title": "Weiter zum Inhalt",
-      "description": "BIPA: Weiter zum Inhalt",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "beauty",
-      "source": "Firecrawl: BIPA",
-      "url": "https://www.bipa.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:36.554Z"
-    },
-    {
-      "id": "fc-BIPA-1796845776554-6merh",
-      "brand": "BIPA",
-      "logo": "💇",
-      "title": "Aber schau gern hier durch die Angebote und finde deine Lieblingsprodu",
-      "description": "BIPA: Aber schau gern hier durch die Angebote und finde deine Lieblingsprodu",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "beauty",
-      "source": "Firecrawl: BIPA",
-      "url": "https://www.bipa.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:36.554Z"
-    },
-    {
-      "id": "fc-BIPA-1796845776554-ojqwt",
-      "brand": "BIPA",
-      "logo": "💇",
-      "title": "€ 0,00](https://www.bipa.at/p/bipa-gutschein-zum-ausdrucken/B3-254107 ",
-      "description": "BIPA: € 0,00](https://www.bipa.at/p/bipa-gutschein-zum-ausdrucken/B3-254107 ",
-      "type": "gratis",
-      "badge": "gratis",
-      "category": "beauty",
-      "source": "Firecrawl: BIPA",
-      "url": "https://www.bipa.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": true,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:36.554Z"
-    },
-    {
-      "id": "fc-BIPA-1796845776554-djwi5",
-      "brand": "BIPA",
-      "logo": "💇",
-      "title": "€ 20,00](https://www.bipa.at/p/mybuddy-adventkalender-classic/B3-78883",
-      "description": "BIPA: € 20,00](https://www.bipa.at/p/mybuddy-adventkalender-classic/B3-78883",
-      "type": "gratis",
-      "badge": "gratis",
-      "category": "beauty",
-      "source": "Firecrawl: BIPA",
-      "url": "https://www.bipa.at/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": true,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:36.554Z"
-    },
-    {
-      "id": "fc-Müller-1796845780579-e17x2",
-      "brand": "Müller",
-      "logo": "🧴",
-      "title": "Zur Navigation springen Zum Hauptinhalt springen",
-      "description": "Müller: Zur Navigation springen Zum Hauptinhalt springen",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "beauty",
-      "source": "Firecrawl: Müller",
-      "url": "https://www.mueller.at/angebote/",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:40.579Z"
-    },
-    {
-      "id": "fc-Müller-1796845780579-8sual",
-      "brand": "Müller",
-      "logo": "🧴",
-      "title": "Bitte benutzen Sie unsere Suchfunktion oder wählen Sie aus, in welcher",
-      "description": "Müller: Bitte benutzen Sie unsere Suchfunktion oder wählen Sie aus, in welcher",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "beauty",
-      "source": "Firecrawl: Müller",
-      "url": "https://www.mueller.at/angebote/",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": null,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:49:40.579Z"
-    },
-    {
-      "id": "fc-Subway-1796845818601-xe70m",
-      "brand": "Subway",
-      "logo": "🥪",
-      "title": "Get a FREE Footlong when you purchase $50 in gift cards",
-      "description": "Subway: Get a FREE Footlong when you purchase $50 in gift cards",
-      "type": "gratis",
-      "badge": "gratis",
-      "category": "essen",
-      "source": "Firecrawl: Subway",
-      "url": "https://www.subway.at/de/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": true,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:50:18.601Z"
-    },
-    {
-      "id": "fc-Subway-1796845818601-raoif",
-      "brand": "Subway",
-      "logo": "🥪",
-      "title": "Get a free Footlong for every $50 gift card purchased through 12/31. T",
-      "description": "Subway: Get a free Footlong for every $50 gift card purchased through 12/31. T",
-      "type": "gratis",
-      "badge": "gratis",
-      "category": "essen",
-      "source": "Firecrawl: Subway",
-      "url": "https://www.subway.at/de/angebote",
-      "expires": "Begrenzt",
-      "distance": "Österreich",
-      "hot": true,
-      "isNew": true,
-      "pubDate": "2026-12-09T19:50:18.601Z"
-    },
     {
       "id": "top-1",
       "brand": "OMV VIVA",
@@ -607,7 +148,7 @@
       "priority": 2
     },
     {
-      "id": "html-MeinBezirk-1796840022824-25ka4",
+      "id": "html-MeinBezirk-1796888886099-j4y5h",
       "brand": "MeinBezirk",
       "logo": "📰",
       "title": "🎁 Gratis Deal via MeinBezirk",
@@ -621,10 +162,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:42.824Z"
+      "pubDate": "2026-12-10T07:48:06.099Z"
     },
     {
-      "id": "html-Kurier-1796840022963-pjmnq",
+      "id": "html-Kurier-1796888886250-3mgnc",
       "brand": "Kurier",
       "logo": "📰",
       "title": "🎁 Gratis Deal via Kurier",
@@ -638,10 +179,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:42.963Z"
+      "pubDate": "2026-12-10T07:48:06.250Z"
     },
     {
-      "id": "html-Krone-1796840023857-imct1",
+      "id": "html-Krone-1796888887439-ip3vw",
       "brand": "Krone",
       "logo": "📰",
       "title": "🎁 Gratis Deal via Krone",
@@ -655,10 +196,27 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:43.857Z"
+      "pubDate": "2026-12-10T07:48:07.439Z"
     },
     {
-      "id": "html-Biorama-1796840030318-zkiyb",
+      "id": "html-Kleine-1796888890842-la9wt",
+      "brand": "Kleine",
+      "logo": "📰",
+      "title": "🎁 Gratis Deal via Kleine",
+      "description": "kostenlos beantragt werden, Teilnahmeberechtigt sind Abschlüsse, die nicht länger als 30 Jahre zurückliegen, auch wenn K",
+      "type": "gratis",
+      "badge": "gratis",
+      "category": "finanzen",
+      "source": "Kleine Zeitung",
+      "url": "https://www.kleinezeitung.at/",
+      "expires": "Begrenzt",
+      "distance": "Wien",
+      "hot": true,
+      "isNew": true,
+      "pubDate": "2026-12-10T07:48:10.842Z"
+    },
+    {
+      "id": "html-Biorama-1796888896485-5kow2",
       "brand": "Biorama",
       "logo": "🌿",
       "title": "🎁 Gratis Deal via Biorama",
@@ -672,10 +230,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:50.318Z"
+      "pubDate": "2026-12-10T07:48:16.485Z"
     },
     {
-      "id": "html-PENNY-1796840035210-olnfr",
+      "id": "html-PENNY-1796888904402-2e1x5",
       "brand": "PENNY",
       "logo": "🛒",
       "title": "🎁 Gratis Deal via PENNY",
@@ -689,10 +247,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:55.210Z"
+      "pubDate": "2026-12-10T07:48:24.402Z"
     },
     {
-      "id": "html-Nah&Frisch-1796840039342-urfgy",
+      "id": "html-Nah&Frisch-1796888909475-12d5v",
       "brand": "Nah&Frisch",
       "logo": "🛒",
       "title": "🎁 Gratis Deal via Nah&Frisch",
@@ -706,10 +264,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:59.342Z"
+      "pubDate": "2026-12-10T07:48:29.475Z"
     },
     {
-      "id": "html-Rituals-1796840040377-g0w6o",
+      "id": "html-Rituals-1796888911293-jq50p",
       "brand": "Rituals",
       "logo": "🧴",
       "title": "🎁 Gratis Deal via Rituals",
@@ -723,10 +281,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:00.377Z"
+      "pubDate": "2026-12-10T07:48:31.293Z"
     },
     {
-      "id": "html-Five Guys-1796840045667-snt62",
+      "id": "html-Five Guys-1796888918120-6p6xt",
       "brand": "Five Guys",
       "logo": "🍔",
       "title": "🎁 Gratis Deal via Five Guys",
@@ -740,10 +298,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:05.667Z"
+      "pubDate": "2026-12-10T07:48:38.120Z"
     },
     {
-      "id": "html-Starbucks-1796840049691-dwae1",
+      "id": "html-Starbucks-1796888923222-j9m9h",
       "brand": "Starbucks",
       "logo": "☕",
       "title": "🎁 Gratis Deal via Starbucks",
@@ -757,10 +315,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:09.691Z"
+      "pubDate": "2026-12-10T07:48:43.222Z"
     },
     {
-      "id": "html-Samsung-1796840058332-igxe8",
+      "id": "html-Samsung-1796888934803-81rgx",
       "brand": "Samsung",
       "logo": "📱",
       "title": "🎁 Gratis Deal via Samsung",
@@ -774,10 +332,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:18.332Z"
+      "pubDate": "2026-12-10T07:48:54.803Z"
     },
     {
-      "id": "rss-1796840063169-1zzwflcta",
+      "id": "rss-1796888941355-srjua33lo",
       "brand": "Google News",
       "logo": "📰",
       "title": "\"Ein Gratis-WLAN für ganz Wien würde die Metropolregion stärken\" - Lea",
@@ -794,7 +352,7 @@
       "pubDate": "2026-12-08T15:30:00.000Z"
     },
     {
-      "id": "rss-1796840063169-qs4ix2v8h",
+      "id": "rss-1796888941355-v6h95htt4",
       "brand": "Gratis-Nikolauskonzert",
       "logo": "📰",
       "title": "Gratis-Nikolauskonzert in Wien-Leopoldstadt - Vienna.at",
@@ -811,7 +369,7 @@
       "pubDate": "2026-12-06T05:05:56.000Z"
     },
     {
-      "id": "rss-1796840063170-8i5i6bc1e",
+      "id": "rss-1796888941355-yjdcqxgg4",
       "brand": "Rotstift",
       "logo": "📰",
       "title": "Rotstift im Bildungsbereich – Wien spart! Schulessen bald nicht mehr f",
@@ -828,7 +386,7 @@
       "pubDate": "2026-11-30T08:00:00.000Z"
     },
     {
-      "id": "rss-1796840063170-u6jiln140",
+      "id": "rss-1796888941355-a8579jtmp",
       "brand": "Wien",
       "logo": "📰",
       "title": "Wien streicht Gratis-Mittagessen für viele Schulkinder - oe24",
@@ -845,58 +403,7 @@
       "pubDate": "2026-11-30T13:42:28.000Z"
     },
     {
-      "id": "rss-1796840063170-wc3f7m6e2",
-      "brand": "Kunst",
-      "logo": "📰",
-      "title": "Kunst mitten in Wien – Neue Gratis-Ausstellung mitten am Praterstern -",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3l2UzdaUE9Ra2NzWWtQSmszZWl2Z2E4ZnZGemRKSlEwTmFDMkdz...",
-      "type": "gratis",
-      "badge": "gratis",
-      "category": "mobilität",
-      "source": "Google News Wien Gratis",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3l2UzdaUE9Ra2NzWWtQSmszZWl2Z2E4ZnZGemRKSlEwTmFDMkdzUGM2N3lkXzRYSVplVEVJMG9aY0I1WnRrX3dJZ3o4cWpPa2p6TnloNDM3MS1MNWtqeDNPdkxlVjRDM0lCRDFSZVJrTUowNFJRZFpFWEkxem9jdi1aSW8?oc=5",
-      "expires": "Begrenzt",
-      "distance": "Wien",
-      "hot": true,
-      "isNew": true,
-      "pubDate": "2026-12-02T16:28:00.000Z"
-    },
-    {
-      "id": "rss-1796840063170-3lf1enhak",
-      "brand": "Google News",
-      "logo": "📰",
-      "title": "1+1 gratis! Deine letzte Chance auf die \"Schlagernacht\" in Wien - oe24",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxORWZUdGdrZDBIR185d052ODRnUHhDcWhhZXB4MlB2WmtQQmxWMG9W...",
-      "type": "gratis",
-      "badge": "gratis",
-      "category": "technik",
-      "source": "Google News Wien Gratis",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORWZUdGdrZDBIR185d052ODRnUHhDcWhhZXB4MlB2WmtQQmxWMG9WRFQ5cndfNnV5NHRtcC14WXdJdEIxWGlndFA1WDdTQjJqTElnYzM1a2VUeVdFcVJiQlJUTkV2MEphdWFFRTdsTUNHcUNfT3FwUk9CX040OTc0NHhLVlJzR1FtQjJYY3BHNkRzbXNGUjVR0gGcAUFVX3lxTE8wU3hPRE5Uc0s3alhtOXVFS3pqTHJLWHE1SWtzY1ItOUgyMkJhS1hRYWYyVjY3VW0yR09Ga3ZVa3RCcVQ2dElSdTJndmFnQTBHcWZVZU4wMkpHT0dpWVl0a05ZLU1TekhmVEI1MzVZOHNaTjkwUk5FTVdVSTByZ0pRZ0czYTFadHlSQTN3eHZrRDBSRVFvRWV5WmtMcA?oc=5",
-      "expires": "Begrenzt",
-      "distance": "Wien",
-      "hot": true,
-      "isNew": true,
-      "pubDate": "2026-11-30T08:19:00.000Z"
-    },
-    {
-      "id": "rss-1796840063170-5iu80qokz",
-      "brand": "Gratis-Event",
-      "logo": "📰",
-      "title": "Gratis-Event am Sonntag: Eine musikalisch-literarische Reise durch Wie",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHhfXzVyaFNPMHRhOFAwOG1ONjQ2SGk0ZmZwa0s5cGF0QnFfd0R6...",
-      "type": "gratis",
-      "badge": "gratis",
-      "category": "technik",
-      "source": "Google News Wien Gratis",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHhfXzVyaFNPMHRhOFAwOG1ONjQ2SGk0ZmZwa0s5cGF0QnFfd0R6OUUxXzhDTGNEM3RBd2VBb05fLWdBYUQzUlNNeGd1b3pubTA4WkdON1duTmo4emNNNmw4b2lqekRnV05xM1BuaWlPT3Izdm5EMjFWWkNXTy1OSm4wWUx0Z19wZF82c2FScFY0TVlWTElmOVZkeUEtYzVtN2F4Y2hCZWVrTlBfcU1lNg?oc=5",
-      "expires": "Begrenzt",
-      "distance": "Wien",
-      "hot": true,
-      "isNew": true,
-      "pubDate": "2026-11-29T05:39:30.000Z"
-    },
-    {
-      "id": "rss-1796840063170-j81b7vcwa",
+      "id": "rss-1796888941355-0mk0sgyy8",
       "brand": "Gratis",
       "logo": "📰",
       "title": "Gratis in Wien am 29. November: 15 kostenlose Tipps - wientoday.at",
@@ -913,7 +420,75 @@
       "pubDate": "2026-11-29T06:12:00.000Z"
     },
     {
-      "id": "rss-1796840063171-0x757sf3b",
+      "id": "rss-1796888941355-x5xky8ebd",
+      "brand": "Kunst",
+      "logo": "📰",
+      "title": "Kunst mitten in Wien – Neue Gratis-Ausstellung mitten am Praterstern -",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3l2UzdaUE9Ra2NzWWtQSmszZWl2Z2E4ZnZGemRKSlEwTmFDMkdz...",
+      "type": "gratis",
+      "badge": "gratis",
+      "category": "mobilität",
+      "source": "Google News Wien Gratis",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3l2UzdaUE9Ra2NzWWtQSmszZWl2Z2E4ZnZGemRKSlEwTmFDMkdzUGM2N3lkXzRYSVplVEVJMG9aY0I1WnRrX3dJZ3o4cWpPa2p6TnloNDM3MS1MNWtqeDNPdkxlVjRDM0lCRDFSZVJrTUowNFJRZFpFWEkxem9jdi1aSW8?oc=5",
+      "expires": "Begrenzt",
+      "distance": "Wien",
+      "hot": true,
+      "isNew": true,
+      "pubDate": "2026-12-02T16:28:00.000Z"
+    },
+    {
+      "id": "rss-1796888941355-ziuxk5lzi",
+      "brand": "Google News",
+      "logo": "📰",
+      "title": "1+1 gratis! Deine letzte Chance auf die \"Schlagernacht\" in Wien - oe24",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxORWZUdGdrZDBIR185d052ODRnUHhDcWhhZXB4MlB2WmtQQmxWMG9W...",
+      "type": "gratis",
+      "badge": "gratis",
+      "category": "technik",
+      "source": "Google News Wien Gratis",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORWZUdGdrZDBIR185d052ODRnUHhDcWhhZXB4MlB2WmtQQmxWMG9WRFQ5cndfNnV5NHRtcC14WXdJdEIxWGlndFA1WDdTQjJqTElnYzM1a2VUeVdFcVJiQlJUTkV2MEphdWFFRTdsTUNHcUNfT3FwUk9CX040OTc0NHhLVlJzR1FtQjJYY3BHNkRzbXNGUjVR0gGcAUFVX3lxTE8wU3hPRE5Uc0s3alhtOXVFS3pqTHJLWHE1SWtzY1ItOUgyMkJhS1hRYWYyVjY3VW0yR09Ga3ZVa3RCcVQ2dElSdTJndmFnQTBHcWZVZU4wMkpHT0dpWVl0a05ZLU1TekhmVEI1MzVZOHNaTjkwUk5FTVdVSTByZ0pRZ0czYTFadHlSQTN3eHZrRDBSRVFvRWV5WmtMcA?oc=5",
+      "expires": "Begrenzt",
+      "distance": "Wien",
+      "hot": true,
+      "isNew": true,
+      "pubDate": "2026-11-30T08:19:00.000Z"
+    },
+    {
+      "id": "rss-1796888941355-cl9srs8yy",
+      "brand": "Gratis-Event",
+      "logo": "📰",
+      "title": "Gratis-Event am Sonntag: Eine musikalisch-literarische Reise durch Wie",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHhfXzVyaFNPMHRhOFAwOG1ONjQ2SGk0ZmZwa0s5cGF0QnFfd0R6...",
+      "type": "gratis",
+      "badge": "gratis",
+      "category": "technik",
+      "source": "Google News Wien Gratis",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHhfXzVyaFNPMHRhOFAwOG1ONjQ2SGk0ZmZwa0s5cGF0QnFfd0R6OUUxXzhDTGNEM3RBd2VBb05fLWdBYUQzUlNNeGd1b3pubTA4WkdON1duTmo4emNNNmw4b2lqekRnV05xM1BuaWlPT3Izdm5EMjFWWkNXTy1OSm4wWUx0Z19wZF82c2FScFY0TVlWTElmOVZkeUEtYzVtN2F4Y2hCZWVrTlBfcU1lNg?oc=5",
+      "expires": "Begrenzt",
+      "distance": "Wien",
+      "hot": true,
+      "isNew": true,
+      "pubDate": "2026-11-29T05:39:30.000Z"
+    },
+    {
+      "id": "rss-1796888941356-c5xhtedya",
+      "brand": "Gratis",
+      "logo": "📰",
+      "title": "Gratis Döner: Wiener Imbiss sammelt für kranke Kinder - weekend.at",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1tSERYYW9oWkVFeFV2QkhEQ1ZtVVprWTZyQjQ4eFdRQ1FfLWlKdVA4...",
+      "type": "gratis",
+      "badge": "gratis",
+      "category": "technik",
+      "source": "Google News Wien Gratis",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tSERYYW9oWkVFeFV2QkhEQ1ZtVVprWTZyQjQ4eFdRQ1FfLWlKdVA4RnN1T1dqVU9ySGg4MG9HQjU1NExkMF9DNklubXY0a3FyM3o0RUI1clNvQndSbWdZUGp6SlZoWkUtWmgxUFhmX0owR0Rk?oc=5",
+      "expires": "Begrenzt",
+      "distance": "Wien",
+      "hot": true,
+      "isNew": true,
+      "pubDate": "2026-11-27T08:00:00.000Z"
+    },
+    {
+      "id": "rss-1796888941356-27mrc2q4g",
       "brand": "Kostenloses",
       "logo": "📰",
       "title": "Kostenloses Mittagessen: Warum das Gratis-Essen an Wiener Schulen bald",
@@ -930,7 +505,7 @@
       "pubDate": "2026-11-30T08:00:00.000Z"
     },
     {
-      "id": "rss-1796840065938-2dhkosoh2",
+      "id": "rss-1796888944288-czyaqxo3m",
       "brand": "Tierische",
       "logo": "💰",
       "title": "Tierische Sicherheitsaktion – Wien: 100 Hunde gratis in Heimtierdatenb",
@@ -947,7 +522,7 @@
       "pubDate": "2026-11-30T08:00:00.000Z"
     },
     {
-      "id": "rss-1796840065938-rxw1x0w35",
+      "id": "rss-1796888944289-ykkx394rn",
       "brand": "Wiener",
       "logo": "💰",
       "title": "Wiener Gratisaktion registriert 100 Hunde in Heimtierdatenbank - nachr",
@@ -964,7 +539,7 @@
       "pubDate": "2026-11-30T08:39:05.000Z"
     },
     {
-      "id": "html-Facebook-1796840067455-6vyjx",
+      "id": "html-Facebook-1796888945215-9f31s",
       "brand": "Facebook",
       "logo": "📘",
       "title": "🎁 Gratis Deal via Facebook",
@@ -978,10 +553,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:27.455Z"
+      "pubDate": "2026-12-10T07:49:05.215Z"
     },
     {
-      "id": "html-TikTok-1796840069067-1p69y",
+      "id": "html-TikTok-1796888946053-edvyo",
       "brand": "TikTok",
       "logo": "🎵",
       "title": "🎁 Gratis Deal via TikTok",
@@ -995,7 +570,7 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:29.067Z"
+      "pubDate": "2026-12-10T07:49:06.053Z"
     },
     {
       "id": "kaffee-2",
@@ -1208,7 +783,7 @@
       "hot": false
     },
     {
-      "id": "rss-1796840063725-qjs0kgwwm",
+      "id": "rss-1796888942041-jbe2tt32f",
       "brand": "Die",
       "logo": "🆕",
       "title": "Die aufregendsten Restaurant-Neueröffnungen in Wien im Dezember 2026 -",
@@ -1222,7 +797,7 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-11-30T09:57:10.000Z"
+      "pubDate": "2026-11-30T08:00:00.000Z"
     },
     {
       "id": "kaffee-1",
@@ -1480,7 +1055,7 @@
       "hot": true
     },
     {
-      "id": "html-MeinBezirk-1796840022825-63bk4",
+      "id": "html-MeinBezirk-1796888886100-mzwcw",
       "brand": "MeinBezirk",
       "logo": "📰",
       "title": "🆕 Neueröffnung via MeinBezirk",
@@ -1494,10 +1069,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:42.825Z"
+      "pubDate": "2026-12-10T07:48:06.100Z"
     },
     {
-      "id": "html-Falter-1796840028353-9izcl",
+      "id": "html-Falter-1796888893735-1seks",
       "brand": "Falter",
       "logo": "📰",
       "title": "🆕 Neueröffnung via Falter",
@@ -1511,10 +1086,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:48.353Z"
+      "pubDate": "2026-12-10T07:48:13.735Z"
     },
     {
-      "id": "html-Falter-1796840028505-y8rm7",
+      "id": "html-Falter-1796888893928-4gc57",
       "brand": "Falter",
       "logo": "🎉",
       "title": "💰 Rabatt via Falter",
@@ -1528,10 +1103,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:48.505Z"
+      "pubDate": "2026-12-10T07:48:13.928Z"
     },
     {
-      "id": "html-A-List-1796840032309-ywbhe",
+      "id": "html-A-List-1796888898510-8l6oc",
       "brand": "A-List",
       "logo": "⭐",
       "title": "🆕 Neueröffnung via A-List",
@@ -1545,10 +1120,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:52.309Z"
+      "pubDate": "2026-12-10T07:48:18.510Z"
     },
     {
-      "id": "html-Wien isst-1796840033750-o7kum",
+      "id": "html-Wien isst-1796888901337-o4d7q",
       "brand": "Wien isst",
       "logo": "🍴",
       "title": "🆕 Neueröffnung via Wien isst",
@@ -1562,10 +1137,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:53.750Z"
+      "pubDate": "2026-12-10T07:48:21.337Z"
     },
     {
-      "id": "html-Unimarkt-1796840037277-8qmdb",
+      "id": "html-Unimarkt-1796888906767-h8rjr",
       "brand": "Unimarkt",
       "logo": "🛒",
       "title": "💰 Rabatt via Unimarkt",
@@ -1579,10 +1154,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:57.277Z"
+      "pubDate": "2026-12-10T07:48:26.767Z"
     },
     {
-      "id": "html-Nah&Frisch-1796840039342-82icp",
+      "id": "html-Nah&Frisch-1796888909476-aw3es",
       "brand": "Nah&Frisch",
       "logo": "🛒",
       "title": "🆕 Neueröffnung via Nah&Frisch",
@@ -1596,10 +1171,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:13:59.342Z"
+      "pubDate": "2026-12-10T07:48:29.476Z"
     },
     {
-      "id": "html-Five Guys-1796840045667-ae7aj",
+      "id": "html-Five Guys-1796888918120-8vax7",
       "brand": "Five Guys",
       "logo": "🍔",
       "title": "💰 Rabatt via Five Guys",
@@ -1613,10 +1188,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:05.667Z"
+      "pubDate": "2026-12-10T07:48:38.120Z"
     },
     {
-      "id": "html-Plachutta-1796840048870-0lsgo",
+      "id": "html-Plachutta-1796888922165-rd2c6",
       "brand": "Plachutta",
       "logo": "🥘",
       "title": "💰 Rabatt via Plachutta",
@@ -1630,10 +1205,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:08.870Z"
+      "pubDate": "2026-12-10T07:48:42.165Z"
     },
     {
-      "id": "html-Aida-1796840052703-3cz0l",
+      "id": "html-Aida-1796888927012-g5qwg",
       "brand": "Aida",
       "logo": "🎀",
       "title": "💰 Rabatt via Aida",
@@ -1647,10 +1222,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:12.703Z"
+      "pubDate": "2026-12-10T07:48:47.012Z"
     },
     {
-      "id": "html-Ströck-1796840055144-9s3cf",
+      "id": "html-Ströck-1796888930376-0gk25",
       "brand": "Ströck",
       "logo": "🥐",
       "title": "💰 Rabatt via Ströck",
@@ -1664,27 +1239,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:15.144Z"
+      "pubDate": "2026-12-10T07:48:50.376Z"
     },
     {
-      "id": "html-Anker-1796840056169-75v1v",
-      "brand": "Anker",
-      "logo": "🥖",
-      "title": "💰 Rabatt via Anker",
-      "description": "-20% vergünstigt.",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "wien",
-      "source": "Anker",
-      "url": "https://www.ankerbrot.at/",
-      "expires": "Begrenzt",
-      "distance": "Wien",
-      "hot": false,
-      "isNew": true,
-      "pubDate": "2026-12-09T18:14:16.169Z"
-    },
-    {
-      "id": "html-Der Mann-1796840057405-pb71q",
+      "id": "html-Der Mann-1796888933526-0vf9j",
       "brand": "Der Mann",
       "logo": "🥐",
       "title": "💰 Rabatt via Der Mann",
@@ -1698,10 +1256,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:17.405Z"
+      "pubDate": "2026-12-10T07:48:53.526Z"
     },
     {
-      "id": "rss-1796840065937-ohuklm4gt",
+      "id": "rss-1796888944287-wzxpnuwz8",
       "brand": "Wien",
       "logo": "💰",
       "title": "Wien: \"youngCaritas\"-Aktion gegen häusliche Gewalt - Katholische Kirch",
@@ -1718,7 +1276,7 @@
       "pubDate": "2026-12-04T12:29:19.000Z"
     },
     {
-      "id": "rss-1796840065937-zkkpujamj",
+      "id": "rss-1796888944287-t158jy1dw",
       "brand": "Polizei",
       "logo": "💰",
       "title": "Polizei Wien straft Raser bei Schwerpunktaktion ab - Kurier",
@@ -1735,24 +1293,7 @@
       "pubDate": "2026-12-08T12:25:00.000Z"
     },
     {
-      "id": "rss-1796840065937-f1h23slvl",
-      "brand": "Charity-Aktion",
-      "logo": "💰",
-      "title": "Charity-Aktion - Prominente Nikolaushelfer beschenken Familien in Wien",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVZ0OW1Bb3VJSzV6YTF6dlhmQXhWdjd0Wmstb05jWThaY1JUWlRJ...",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "mobilität",
-      "source": "Google News Aktion Wien",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVZ0OW1Bb3VJSzV6YTF6dlhmQXhWdjd0Wmstb05jWThaY1JUWlRJOExsTDRneHk2WGczMEp6czNxVF9xTHdxN3JETDBDTld5S1YtR1JBdDlWdUpYQjNxM0wwVlBlVjlYTk1MdHV3dFpTbXE1UEZVOTRzY1NPMGhlOTZIRjJNdzQzUGZwZGtyemREU191UDFIUjcyM3k?oc=5",
-      "expires": "Begrenzt",
-      "distance": "Wien",
-      "hot": false,
-      "isNew": true,
-      "pubDate": "2026-12-04T10:15:00.000Z"
-    },
-    {
-      "id": "rss-1796840065937-dc44c60uc",
+      "id": "rss-1796888944287-f32rf3pcy",
       "brand": "Wien",
       "logo": "💰",
       "title": "Wien Ticket Adventaktion 2026: Bis zu 25 % Rabatt - wientoday.at",
@@ -1769,7 +1310,24 @@
       "pubDate": "2026-12-01T14:48:00.000Z"
     },
     {
-      "id": "rss-1796840065937-3ldv5thm3",
+      "id": "rss-1796888944287-vjgtx4gwd",
+      "brand": "Charity-Aktion",
+      "logo": "💰",
+      "title": "Charity-Aktion - Prominente Nikolaushelfer beschenken Familien in Wien",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVZ0OW1Bb3VJSzV6YTF6dlhmQXhWdjd0Wmstb05jWThaY1JUWlRJ...",
+      "type": "rabatt",
+      "badge": "limited",
+      "category": "mobilität",
+      "source": "Google News Aktion Wien",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVZ0OW1Bb3VJSzV6YTF6dlhmQXhWdjd0Wmstb05jWThaY1JUWlRJOExsTDRneHk2WGczMEp6czNxVF9xTHdxN3JETDBDTld5S1YtR1JBdDlWdUpYQjNxM0wwVlBlVjlYTk1MdHV3dFpTbXE1UEZVOTRzY1NPMGhlOTZIRjJNdzQzUGZwZGtyemREU191UDFIUjcyM3k?oc=5",
+      "expires": "Begrenzt",
+      "distance": "Wien",
+      "hot": false,
+      "isNew": true,
+      "pubDate": "2026-12-04T10:15:00.000Z"
+    },
+    {
+      "id": "rss-1796888944287-tgl7riebi",
       "brand": "Adventaktion",
       "logo": "💰",
       "title": "Adventaktion bei Wien Ticket: Vorfreude schenken zum Vorteilspreis - W",
@@ -1786,7 +1344,7 @@
       "pubDate": "2026-11-30T09:00:24.000Z"
     },
     {
-      "id": "rss-1796840065937-msyglg4pw",
+      "id": "rss-1796888944287-36w54kc3c",
       "brand": "Wunschbaum-Aktion",
       "logo": "💰",
       "title": "Wunschbaum-Aktion: Bei INTERSPAR in Wien und Klosterneuburg - oe24",
@@ -1803,24 +1361,7 @@
       "pubDate": "2026-11-26T08:17:44.000Z"
     },
     {
-      "id": "rss-1796840065937-hcqytn91c",
-      "brand": "Charity-Aktion",
-      "logo": "💰",
-      "title": "Charity-Aktion: Welcher Austro-Star steckt unter der Nikolaus-Mütze? -",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVliY3phNWdDeDJ5V0pzTkNyY2xuTTNaNm1EZU11aTJYeFZNM1lZ...",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "wien",
-      "source": "Google News Aktion Wien",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVliY3phNWdDeDJ5V0pzTkNyY2xuTTNaNm1EZU11aTJYeFZNM1lZSy04c2VqZzB1N3lxVjlNOEREYndwdmRqelBzZk1yUFY4S0tEU2tLRmdBM1IwYW9Xdl9zNVotOGZEbzFWMG9yWUdrUlQyTlI1T1V3a3FibFFIc0VqQ1pHX2kwR0NrWS1kZVd0WjZ3dS1kT3A4SWFBSjdYdFhENHk5MWgwc00?oc=5",
-      "expires": "Begrenzt",
-      "distance": "Wien",
-      "hot": false,
-      "isNew": true,
-      "pubDate": "2026-12-03T09:38:12.000Z"
-    },
-    {
-      "id": "rss-1796840065938-08g8fq2bm",
+      "id": "rss-1796888944288-84s906ge2",
       "brand": "Exklusiver",
       "logo": "💰",
       "title": "Exklusiver Presale - Wien zeigt Zähne: Der erste Ball der Vampire komm",
@@ -1837,7 +1378,7 @@
       "pubDate": "2026-11-26T08:00:00.000Z"
     },
     {
-      "id": "rss-1796840065939-izuc851ve",
+      "id": "rss-1796888944290-x4yqbooo7",
       "brand": "Google News",
       "logo": "💰",
       "title": "„Tanken zu FPÖ-Preisen“: So hoch ist die Strafe nach blauer PR-Aktion ",
@@ -1854,7 +1395,7 @@
       "pubDate": "2026-11-26T08:00:00.000Z"
     },
     {
-      "id": "html-TikTok-1796840069069-8nar2",
+      "id": "html-TikTok-1796888946054-6uppj",
       "brand": "TikTok",
       "logo": "🎵",
       "title": "💰 Rabatt via TikTok",
@@ -1868,7 +1409,7 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2026-12-09T18:14:29.069Z"
+      "pubDate": "2026-12-10T07:49:06.054Z"
     },
     {
       "id": "essen-3",

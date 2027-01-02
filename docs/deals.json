@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-02T12:53:38.878Z",
-  "totalDeals": 85,
+  "lastUpdated": "2027-01-02T14:47:03.139Z",
+  "totalDeals": 86,
   "deals": [
     {
       "id": "top-1",
@@ -148,7 +148,24 @@
       "priority": 2
     },
     {
-      "id": "html-MeinBezirk-1798875014076-4p6dt",
+      "id": "html-Vienna.at-1798901145281-vyjvz",
+      "brand": "Vienna.at",
+      "logo": "📰",
+      "title": "🎁 Gratis Deal via Vienna.at",
+      "description": "gratiskonzert-im-frau-mayer-in-der-wiener-city/11711951\" aria-label=\"Jazz zum Jahresauftakt: Gratiskonzert im Frau Mayer",
+      "type": "gratis",
+      "badge": "gratis",
+      "category": "wien",
+      "source": "Vienna.at",
+      "url": "https://www.vienna.at/",
+      "expires": "Begrenzt",
+      "distance": "Wien",
+      "hot": true,
+      "isNew": true,
+      "pubDate": "2027-01-02T14:45:45.281Z"
+    },
+    {
+      "id": "html-MeinBezirk-1798901148023-2cgus",
       "brand": "MeinBezirk",
       "logo": "📰",
       "title": "🎁 Gratis Deal via MeinBezirk",
@@ -162,10 +179,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:14.076Z"
+      "pubDate": "2027-01-02T14:45:48.023Z"
     },
     {
-      "id": "html-Kurier-1798875014222-jwqlc",
+      "id": "html-Kurier-1798901148284-azqhe",
       "brand": "Kurier",
       "logo": "📰",
       "title": "🎁 Gratis Deal via Kurier",
@@ -179,14 +196,14 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:14.222Z"
+      "pubDate": "2027-01-02T14:45:48.284Z"
     },
     {
-      "id": "html-Krone-1798875015093-jw8ty",
+      "id": "html-Krone-1798901149316-vl21b",
       "brand": "Krone",
       "logo": "📰",
       "title": "🎁 Gratis Deal via Krone",
-      "description": "Gratis-Konzert um 19 Uhr im Prater.\" title=\"Starpix / A. Tuma\" class=\"img-responsive lazyload\" loading=\"lazy\" />",
+      "description": "Kostenlose Spiele",
       "type": "gratis",
       "badge": "gratis",
       "category": "wien",
@@ -196,10 +213,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:15.093Z"
+      "pubDate": "2027-01-02T14:45:49.316Z"
     },
     {
-      "id": "html-Biorama-1798875024782-5pjs7",
+      "id": "html-Biorama-1798901162783-2k0q0",
       "brand": "Biorama",
       "logo": "🌿",
       "title": "🎁 Gratis Deal via Biorama",
@@ -213,10 +230,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:24.782Z"
+      "pubDate": "2027-01-02T14:46:02.783Z"
     },
     {
-      "id": "html-PENNY-1798875029175-wioz3",
+      "id": "html-PENNY-1798901169702-10b8u",
       "brand": "PENNY",
       "logo": "🛒",
       "title": "🎁 Gratis Deal via PENNY",
@@ -230,10 +247,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:29.175Z"
+      "pubDate": "2027-01-02T14:46:09.702Z"
     },
     {
-      "id": "html-Nah&Frisch-1798875033036-gw86o",
+      "id": "html-Nah&Frisch-1798901175699-dtaw1",
       "brand": "Nah&Frisch",
       "logo": "🛒",
       "title": "🎁 Gratis Deal via Nah&Frisch",
@@ -247,10 +264,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:33.036Z"
+      "pubDate": "2027-01-02T14:46:15.699Z"
     },
     {
-      "id": "html-Rituals-1798875033687-5696p",
+      "id": "html-Rituals-1798901177509-2k655",
       "brand": "Rituals",
       "logo": "🧴",
       "title": "🎁 Gratis Deal via Rituals",
@@ -264,10 +281,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:33.687Z"
+      "pubDate": "2027-01-02T14:46:17.509Z"
     },
     {
-      "id": "html-Five Guys-1798875041103-jhye2",
+      "id": "html-Five Guys-1798901185637-fkthz",
       "brand": "Five Guys",
       "logo": "🍔",
       "title": "🎁 Gratis Deal via Five Guys",
@@ -281,10 +298,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:41.103Z"
+      "pubDate": "2027-01-02T14:46:25.637Z"
     },
     {
-      "id": "html-Starbucks-1798875044324-1rc2c",
+      "id": "html-Starbucks-1798901191705-lv724",
       "brand": "Starbucks",
       "logo": "☕",
       "title": "🎁 Gratis Deal via Starbucks",
@@ -298,10 +315,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:44.324Z"
+      "pubDate": "2027-01-02T14:46:31.705Z"
     },
     {
-      "id": "html-Samsung-1798875052298-3nsur",
+      "id": "html-Samsung-1798901200237-l3mrf",
       "brand": "Samsung",
       "logo": "📱",
       "title": "🎁 Gratis Deal via Samsung",
@@ -315,10 +332,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:52.298Z"
+      "pubDate": "2027-01-02T14:46:40.237Z"
     },
     {
-      "id": "rss-1798875066280-jmhkcie87",
+      "id": "rss-1798901215268-u8pke4joj",
       "brand": "Ab",
       "logo": "📰",
       "title": "Ab heute wirst du deinen Christbaum in Wien gratis los - 5 Minuten",
@@ -335,7 +352,7 @@
       "pubDate": "2026-12-28T08:00:13.000Z"
     },
     {
-      "id": "rss-1798875066280-nw7f152j9",
+      "id": "rss-1798901215268-g0mtx5car",
       "brand": "Raus",
       "logo": "📰",
       "title": "Raus aus Gas in Wien: Gratis-Beratung für Ökoenergie - Wiener Bezirksb",
@@ -352,7 +369,7 @@
       "pubDate": "2026-12-26T13:10:00.000Z"
     },
     {
-      "id": "rss-1798875066280-gcfby4hq8",
+      "id": "rss-1798901215269-3ox8yh2fv",
       "brand": "Railjets",
       "logo": "📰",
       "title": "Railjets &amp; S-Bahnen im Miniaturformat: Gratis Modelleisenbahn-Auss",
@@ -369,7 +386,7 @@
       "pubDate": "2026-12-27T08:54:44.000Z"
     },
     {
-      "id": "rss-1798875066281-1yxju8mph",
+      "id": "rss-1798901215269-vm36255ha",
       "brand": "Christbaum",
       "logo": "📰",
       "title": "Christbaum entsorgen: Hier kannst du deinen Baum in Wien gratis abgebe",
@@ -386,7 +403,7 @@
       "pubDate": "2026-12-28T13:25:55.000Z"
     },
     {
-      "id": "rss-1798875066281-i2oeo91rv",
+      "id": "rss-1798901215269-4j9xbk9lh",
       "brand": "Google News",
       "logo": "📰",
       "title": "\"Ein Gratis-WLAN für ganz Wien würde die Metropolregion stärken\" - Lea",
@@ -403,24 +420,24 @@
       "pubDate": "2026-12-23T08:00:00.000Z"
     },
     {
-      "id": "rss-1798875066281-gfruwq9gm",
-      "brand": "Stadt",
+      "id": "rss-1798901215269-aqsywvxia",
+      "brand": "Orgelmusik",
       "logo": "📰",
-      "title": "Stadt Wien warnt – Brandgefahr steigt – Wiener bekommen Rauchmelder gr",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQQV9UTG1tdXR5TDl1ZEE0UkpNcGNUTW9XX0MxaVR1YmZ0dHY2cDEz...",
+      "title": "Orgelmusik in Wien am Sonntag 2027: Gratis-Konzerte - wientoday.at",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1qUFQ3OVlDU2pZQWFtT1VZSndndUdSajhvLXN1UWI5TUM5UVFoYS1f...",
       "type": "gratis",
       "badge": "gratis",
       "category": "wien",
       "source": "Google News Wien Gratis",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQV9UTG1tdXR5TDl1ZEE0UkpNcGNUTW9XX0MxaVR1YmZ0dHY2cDEzcUtsa2JZR3VpOWZFVGpMVERKcG5KV2ZJZ3JKeG9iNks2RU9wWXNoMm15QXR6ZDZyZkkxR0ZubXk2ZzM4ZkNQdndIYTIyMDBOWE5MeTZWOXpubEZfS3V3dUlvZTd3XzJfRQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qUFQ3OVlDU2pZQWFtT1VZSndndUdSajhvLXN1UWI5TUM5UVFoYS1fTUhCZGREYnJBS3dVV1RlY3M3U2lzMGp4QVZXZHU3cjBmZVh0OGVMeWR4eXdnTnZJTktodzFMWkVYay1HTDNINmQ?oc=5",
       "expires": "Begrenzt",
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2026-12-26T09:35:00.000Z"
+      "pubDate": "2027-01-02T11:05:11.000Z"
     },
     {
-      "id": "rss-1798875066282-2z7p4ccvk",
+      "id": "rss-1798901215270-xu4too8uj",
       "brand": "Rauchmelder",
       "logo": "📰",
       "title": "Rauchmelder in Wien: Gratis im Gemeindebau, Tipps 2027 - wientoday.at",
@@ -437,7 +454,7 @@
       "pubDate": "2026-12-26T13:20:40.000Z"
     },
     {
-      "id": "rss-1798875066283-b2egfzl1e",
+      "id": "rss-1798901215272-qnkhm3z0m",
       "brand": "Wo",
       "logo": "📰",
       "title": "Wo Modelleisenbahn in Wien gratis zu sehen ist: Railjet am Mexikoplatz",
@@ -454,7 +471,7 @@
       "pubDate": "2026-12-27T18:31:49.000Z"
     },
     {
-      "id": "rss-1798875066284-xt6i20ftt",
+      "id": "rss-1798901215273-0akt4fzyq",
       "brand": "Gartenpalais",
       "logo": "📰",
       "title": "Gartenpalais Liechtenstein 2027: Rubens gratis, Führungen - wientoday.",
@@ -471,7 +488,7 @@
       "pubDate": "2026-12-26T12:05:20.000Z"
     },
     {
-      "id": "html-Facebook-1798875072667-7ognb",
+      "id": "html-Facebook-1798901218741-opunb",
       "brand": "Facebook",
       "logo": "📘",
       "title": "🎁 Gratis Deal via Facebook",
@@ -485,10 +502,10 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:31:12.667Z"
+      "pubDate": "2027-01-02T14:46:58.741Z"
     },
     {
-      "id": "html-TikTok-1798875073284-zyk0k",
+      "id": "html-TikTok-1798901220979-0ps6p",
       "brand": "TikTok",
       "logo": "🎵",
       "title": "🎁 Gratis Deal via TikTok",
@@ -502,7 +519,7 @@
       "distance": "Wien",
       "hot": true,
       "isNew": true,
-      "pubDate": "2027-01-02T07:31:13.284Z"
+      "pubDate": "2027-01-02T14:47:00.979Z"
     },
     {
       "id": "kaffee-2",
@@ -955,7 +972,7 @@
       "hot": true
     },
     {
-      "id": "html-Falter-1798875020087-rdm7z",
+      "id": "html-Falter-1798901158061-g1k61",
       "brand": "Falter",
       "logo": "🎉",
       "title": "💰 Rabatt via Falter",
@@ -969,10 +986,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:20.087Z"
+      "pubDate": "2027-01-02T14:45:58.061Z"
     },
     {
-      "id": "html-A-List-1798875026167-5n4ig",
+      "id": "html-A-List-1798901164899-05en6",
       "brand": "A-List",
       "logo": "⭐",
       "title": "🆕 Neueröffnung via A-List",
@@ -986,10 +1003,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:26.167Z"
+      "pubDate": "2027-01-02T14:46:04.899Z"
     },
     {
-      "id": "html-Unimarkt-1798875030888-nwqyl",
+      "id": "html-Unimarkt-1798901172050-dwxgd",
       "brand": "Unimarkt",
       "logo": "🛒",
       "title": "💰 Rabatt via Unimarkt",
@@ -1003,10 +1020,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:30.888Z"
+      "pubDate": "2027-01-02T14:46:12.050Z"
     },
     {
-      "id": "html-Nah&Frisch-1798875033036-wog2v",
+      "id": "html-Nah&Frisch-1798901175699-4gx7g",
       "brand": "Nah&Frisch",
       "logo": "🛒",
       "title": "🆕 Neueröffnung via Nah&Frisch",
@@ -1020,10 +1037,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:33.036Z"
+      "pubDate": "2027-01-02T14:46:15.699Z"
     },
     {
-      "id": "html-Rituals-1798875033690-7kbqu",
+      "id": "html-Rituals-1798901177512-nmkky",
       "brand": "Rituals",
       "logo": "🧴",
       "title": "💰 Rabatt via Rituals",
@@ -1037,10 +1054,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:33.690Z"
+      "pubDate": "2027-01-02T14:46:17.512Z"
     },
     {
-      "id": "html-Five Guys-1798875041103-5xg69",
+      "id": "html-Five Guys-1798901185637-ohjnf",
       "brand": "Five Guys",
       "logo": "🍔",
       "title": "💰 Rabatt via Five Guys",
@@ -1054,10 +1071,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:41.103Z"
+      "pubDate": "2027-01-02T14:46:25.637Z"
     },
     {
-      "id": "html-Plachutta-1798875043507-d5oob",
+      "id": "html-Plachutta-1798901189433-mab14",
       "brand": "Plachutta",
       "logo": "🥘",
       "title": "💰 Rabatt via Plachutta",
@@ -1071,10 +1088,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:43.507Z"
+      "pubDate": "2027-01-02T14:46:29.433Z"
     },
     {
-      "id": "html-Aida-1798875045807-ika0l",
+      "id": "html-Aida-1798901193064-stuab",
       "brand": "Aida",
       "logo": "🎀",
       "title": "💰 Rabatt via Aida",
@@ -1088,10 +1105,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:45.807Z"
+      "pubDate": "2027-01-02T14:46:33.064Z"
     },
     {
-      "id": "html-Ströck-1798875048415-kep01",
+      "id": "html-Ströck-1798901196202-8secz",
       "brand": "Ströck",
       "logo": "🥐",
       "title": "💰 Rabatt via Ströck",
@@ -1105,10 +1122,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:48.415Z"
+      "pubDate": "2027-01-02T14:46:36.202Z"
     },
     {
-      "id": "html-Der Mann-1798875051051-806bx",
+      "id": "html-Der Mann-1798901199537-7l8fl",
       "brand": "Der Mann",
       "logo": "🥐",
       "title": "💰 Rabatt via Der Mann",
@@ -1122,10 +1139,10 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2027-01-02T07:30:51.051Z"
+      "pubDate": "2027-01-02T14:46:39.537Z"
     },
     {
-      "id": "rss-1798875071966-1mdyeeu9t",
+      "id": "rss-1798901217382-vbm0dj741",
       "brand": "Schwerpunktaktion",
       "logo": "💰",
       "title": "Schwerpunktaktion in Wien: Gruppe Sofortmaßnahmen stellt 300 Kilogramm",
@@ -1142,7 +1159,7 @@
       "pubDate": "2026-12-31T08:37:18.000Z"
     },
     {
-      "id": "rss-1798875071966-4iajk42tt",
+      "id": "rss-1798901217382-twohxof31",
       "brand": "Noch",
       "logo": "💰",
       "title": "Noch bis 27. Dezember: Die Wien Ticket Adventaktion - Wien Holding",
@@ -1159,7 +1176,7 @@
       "pubDate": "2026-12-22T07:04:38.000Z"
     },
     {
-      "id": "rss-1798875071966-dmd9fzsg0",
+      "id": "rss-1798901217382-vw486oq90",
       "brand": "PENNY-Wunschbaum-Aktion",
       "logo": "💰",
       "title": "PENNY-Wunschbaum-Aktion erfüllt Wünsche im TierQuarTier Wien - schauvo",
@@ -1176,7 +1193,7 @@
       "pubDate": "2026-12-23T03:41:31.000Z"
     },
     {
-      "id": "rss-1798875071966-kp7tgxzbm",
+      "id": "rss-1798901217382-pzfz9y4cy",
       "brand": "Wien",
       "logo": "💰",
       "title": "Wien muss Venedig werden: Kunsthalle holt Holzinger-Aktion - Kleine Ze",
@@ -1193,41 +1210,7 @@
       "pubDate": "2026-12-21T19:07:00.000Z"
     },
     {
-      "id": "rss-1798875071966-me5pfrdyd",
-      "brand": "Aktion",
-      "logo": "💰",
-      "title": "Aktion in Wien – Polizei stoppt 14-Jährigen: 636 Böller gefunden - Heu",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTG9aemtVRHVkdHpfNXJZMC1WX2xQaTFBd0xscnFHczQyekFKQU1i...",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "technik",
-      "source": "Google News Aktion Wien",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTG9aemtVRHVkdHpfNXJZMC1WX2xQaTFBd0xscnFHczQyekFKQU1iNThzRmZjWVpKTnlDdG9KX1BrYlhyaWZUT0N0V1RxajFldWVxcENOOEZSOEVjRzkxNXF1X1BHam4wbVhyUWVVMk9reFJud3YxdTR3eVFGbk9FQVJQVEpjOE0t?oc=5",
-      "expires": "Begrenzt",
-      "distance": "Wien",
-      "hot": false,
-      "isNew": true,
-      "pubDate": "2026-12-24T08:00:00.000Z"
-    },
-    {
-      "id": "rss-1798875071967-rsglg5706",
-      "brand": "Stromkosten",
-      "logo": "💰",
-      "title": "Stromkosten Wien 2027: Netzentgelte und 20 % Rabatt - wientoday.at",
-      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE10ZGs0bW42MVVDOEkycGp5RHZHdnRtbGY5dUxYWjJNMnRaY1AyeXRs...",
-      "type": "rabatt",
-      "badge": "limited",
-      "category": "wien",
-      "source": "Google News Aktion Wien",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10ZGs0bW42MVVDOEkycGp5RHZHdnRtbGY5dUxYWjJNMnRaY1AyeXRsZ0xhM3hvbzZpR01QNXFPR3FxWERXTjJ0YzhWdTRxUHd3SnNMZm5Ibk5jYTZTUHBTR0g5aG1NNW1CTllRUWpPMDR3MlBKR0lsbThn?oc=5",
-      "expires": "Begrenzt",
-      "distance": "Wien",
-      "hot": false,
-      "isNew": true,
-      "pubDate": "2026-12-22T04:54:29.000Z"
-    },
-    {
-      "id": "rss-1798875071967-m689vctcv",
+      "id": "rss-1798901217382-dsdrls3p2",
       "brand": "Wunschbaum-Aktion",
       "logo": "💰",
       "title": "Wunschbaum-Aktion: REWE und PENNY erfüllen tierische Weihnachtswünsche",
@@ -1244,7 +1227,41 @@
       "pubDate": "2026-12-22T08:00:00.000Z"
     },
     {
-      "id": "html-TikTok-1798875073286-r9aiu",
+      "id": "rss-1798901217383-gy6tv0a2v",
+      "brand": "Aktion",
+      "logo": "💰",
+      "title": "Aktion in Wien – Polizei stoppt 14-Jährigen: 636 Böller gefunden - Heu",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTG9aemtVRHVkdHpfNXJZMC1WX2xQaTFBd0xscnFHczQyekFKQU1i...",
+      "type": "rabatt",
+      "badge": "limited",
+      "category": "technik",
+      "source": "Google News Aktion Wien",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTG9aemtVRHVkdHpfNXJZMC1WX2xQaTFBd0xscnFHczQyekFKQU1iNThzRmZjWVpKTnlDdG9KX1BrYlhyaWZUT0N0V1RxajFldWVxcENOOEZSOEVjRzkxNXF1X1BHam4wbVhyUWVVMk9reFJud3YxdTR3eVFGbk9FQVJQVEpjOE0t?oc=5",
+      "expires": "Begrenzt",
+      "distance": "Wien",
+      "hot": false,
+      "isNew": true,
+      "pubDate": "2026-12-24T08:00:00.000Z"
+    },
+    {
+      "id": "rss-1798901217383-5z5pgmjty",
+      "brand": "Stromkosten",
+      "logo": "💰",
+      "title": "Stromkosten Wien 2027: Netzentgelte und 20 % Rabatt - wientoday.at",
+      "description": "&lt;a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE10ZGs0bW42MVVDOEkycGp5RHZHdnRtbGY5dUxYWjJNMnRaY1AyeXRs...",
+      "type": "rabatt",
+      "badge": "limited",
+      "category": "wien",
+      "source": "Google News Aktion Wien",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10ZGs0bW42MVVDOEkycGp5RHZHdnRtbGY5dUxYWjJNMnRaY1AyeXRsZ0xhM3hvbzZpR01QNXFPR3FxWERXTjJ0YzhWdTRxUHd3SnNMZm5Ibk5jYTZTUHBTR0g5aG1NNW1CTllRUWpPMDR3MlBKR0lsbThn?oc=5",
+      "expires": "Begrenzt",
+      "distance": "Wien",
+      "hot": false,
+      "isNew": true,
+      "pubDate": "2026-12-22T04:54:29.000Z"
+    },
+    {
+      "id": "html-TikTok-1798901220981-eu30a",
       "brand": "TikTok",
       "logo": "🎵",
       "title": "💰 Rabatt via TikTok",
@@ -1258,7 +1275,7 @@
       "distance": "Wien",
       "hot": false,
       "isNew": true,
-      "pubDate": "2027-01-02T07:31:13.286Z"
+      "pubDate": "2027-01-02T14:47:00.981Z"
     },
     {
       "id": "essen-3",
